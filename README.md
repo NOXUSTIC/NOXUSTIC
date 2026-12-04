@@ -61,7 +61,6 @@ I'm **Saadat**: a robotics engineer who goes all the way down to the chip. I des
 | 🦾 | **KHR arm board** | Robot-arm controller board with potentiometer control mode | 🔒 in the workshop |
 | ⏱️ | **Fan timer → IoT** | NE555 + CD4017 single-sided board, then an ESP32 version with SPICE thermal simulation | 🧪 prototype |
 | 🏁 | **[Line follower](https://github.com/NOXUSTIC/LINE-FOLLOWER-BASIC)** | C++ + IR sensor array ([sensor test kit](https://github.com/NOXUSTIC/SENSOR-CHECKING-FOR-LFR)) | 🟢 |
-| 🎮 | **ফিডা হালারে** | Godot 4 multiplayer street sandbox with a Bengali UI | 🧪 prototype |
 
 ## 🗺 World map <sub><sup>`LIVE`</sup></sub>
 
