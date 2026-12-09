@@ -88,6 +88,7 @@ I'm **Saadat**: a robotics engineer who goes all the way down to the chip. I des
 
 <!--LOG:START-->
 ```text
+[2026-12-09] <NOXUSTIC> shipped a release of BOTGyro
 [2026-12-04] <NOXUSTIC> opened a branch in BOTSense
 [2026-11-29] <NOXUSTIC> shipped a release of BOTGyro
 [2026-11-29] <NOXUSTIC> pushed commits to BOTGyro
@@ -95,7 +96,6 @@ I'm **Saadat**: a robotics engineer who goes all the way down to the chip. I des
 [2026-11-09] <NOXUSTIC> merged a pull request in arduino/library-registry
 [2026-11-09] <NOXUSTIC> opened a pull request in arduino/library-registry
 [2026-11-09] <NOXUSTIC> pushed commits to library-registry
-[2026-11-09] <NOXUSTIC> shipped a release of BOTGyro
 ```
 <!--LOG:END-->
 
