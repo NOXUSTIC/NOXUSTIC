@@ -93,9 +93,9 @@ I'm **Saadat**: a robotics engineer who goes all the way down to the chip. I des
 [2026-11-29] <NOXUSTIC> shipped a release of BOTGyro
 [2026-11-29] <NOXUSTIC> pushed commits to BOTGyro
 [2026-11-11] <NOXUSTIC> pushed commits to BOTGyro ×6
-[2026-11-09] <NOXUSTIC> merged a pull request in arduino/library-registry
-[2026-11-09] <NOXUSTIC> opened a pull request in arduino/library-registry
 [2026-11-09] <NOXUSTIC> pushed commits to library-registry
+[2026-11-09] <NOXUSTIC> pushed commits to BOTGyro
+[2026-11-09] <NOXUSTIC> opened a branch in BOTGyro
 ```
 <!--LOG:END-->
 
