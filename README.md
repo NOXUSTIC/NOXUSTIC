@@ -94,6 +94,7 @@ I'm **Saadat**: a robotics engineer who goes all the way down to the chip. I des
 [2026-12-04] <NOXUSTIC> opened a branch in BOTSense
 [2026-11-29] <NOXUSTIC> shipped a release of BOTGyro
 [2026-11-29] <NOXUSTIC> pushed commits to BOTGyro
+[2026-11-18] <NOXUSTIC> open-sourced smart-cat-feeder
 ```
 <!--LOG:END-->
 
